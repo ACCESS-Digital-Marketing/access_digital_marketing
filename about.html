@@ -1,0 +1,347 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src * 'self' data: blob: 'unsafe-inline' 'unsafe-eval'; img-src * data: blob: https:; font-src * data: https:; connect-src *; frame-ancestors *;">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+<meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="من نحن | Access Digital Marketing - access-digital-marketing">
+    <meta property="og:description" content="من نحن — Access Digital Marketing (access-digital-marketing) وكالة تسويق رقمي">
+    <meta property="og:url" content="https://access-4t1.pages.dev/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://access-4t1.pages.dev/images/abut-access.png">
+    <meta property="og:site_name" content="ACCESS Digital">
+    <link rel="canonical" href="https://access-4t1.pages.dev/about.html">
+<meta name="description" content="من نحن — Access Digital Marketing (access-digital-marketing) وكالة تسويق رقمي متخصصة في بناء الهويات الرقمية وإدارة الحملات الإعلانية وتطوير المواقع وحماية المواقع الإلكترونية">
+<meta name="keywords" content="access-digital-marketing, ACCESS Digital Marketing, تسويق رقمي, تسويق إلكتروني, تصميم مواقع, هوية بصرية, جرافيك ديزاين, أمن سيبراني, حملات إعلانية, سوشيال ميديا, digital marketing, branding, web design, cybersecurity, egypt marketing agency">
+<meta name="author" content="ACCESS Digital Marketing">
+<title>من نحن | Access Digital Marketing - access-digital-marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#08080f;--surface:#0c0c18;--card:#11111f;--border:rgba(255,255,255,0.07);--gold:#2563eb;--gold2:#7c3aed;--white:#ffffff;--muted:rgba(255,255,255,0.5);--text:rgba(255,255,255,0.85);--r:16px;--r-lg:28px;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}html{scroll-behavior:smooth;}
+body{font-family:'Cairo',sans-serif;background:var(--ink);color:var(--text);direction:rtl;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}img{display:block;max-width:100%;}
+::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:var(--ink);}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px;}
+
+nav{position:fixed;inset:0 0 auto 0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:0 6%;height:72px;background:rgba(8,8,15,0.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:background .4s;}
+.logo{font-size:1.5rem;font-weight:900;letter-spacing:5px;background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.menu{display:flex;list-style:none;gap:2.5rem;}
+.menu a{font-size:.95rem;font-weight:600;color:var(--muted);letter-spacing:.5px;transition:color .3s;position:relative;}
+.menu a::after{content:'';position:absolute;bottom:-4px;right:0;width:0;height:1px;background:var(--gold);transition:width .3s;}
+.menu a:hover{color:var(--white);}.menu a:hover::after{width:100%;}
+
+.lang-dropdown{position:relative;}
+#langBtn{display:flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid rgba(255,255,255,0.15);border-radius:50px;background:rgba(255,255,255,0.05);color:var(--muted);font-family:'Cairo',sans-serif;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .3s;white-space:nowrap;}
+#langBtn:hover{border-color:var(--gold);color:var(--white);background:rgba(37,99,235,0.08);}
+#langBtn .lang-flag{font-size:1.1rem;}
+#langBtn .lang-arrow{font-size:.65rem;transition:transform .3s;opacity:.6;}
+.lang-dropdown.open #langBtn .lang-arrow{transform:rotate(180deg);}
+.lang-dropdown.open #langBtn{border-color:var(--gold);color:var(--white);}
+.lang-menu{display:none;position:absolute;top:calc(100% + 10px);left:0;background:rgba(17,17,31,0.98);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:6px;min-width:200px;z-index:1001;backdrop-filter:blur(30px);box-shadow:0 20px 60px rgba(0,0,0,0.5);}
+.lang-menu.show{display:block;}
+.lang-menu button{display:flex;align-items:center;gap:12px;width:100%;padding:11px 16px;border:none;background:transparent;color:rgba(255,255,255,0.5);font-family:'Cairo',sans-serif;font-size:.9rem;font-weight:600;cursor:pointer;border-radius:12px;transition:all .2s;}
+.lang-menu button:hover{background:rgba(37,99,235,.1);color:var(--white);}
+.lang-menu button.active{color:var(--gold);background:rgba(37,99,235,.1);}
+.lang-menu button .lang-emoji{font-size:1.2rem;}
+
+.page-hero{padding:140px 6% 80px;background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(37,99,235,.18),transparent 70%),var(--ink);text-align:center;position:relative;overflow:hidden;}
+.page-hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 60% at 50% 50%,black,transparent);}
+.page-hero-label{display:inline-flex;align-items:center;gap:10px;padding:7px 20px;border:1px solid rgba(37,99,235,.3);border-radius:50px;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--gold);margin-bottom:2rem;text-transform:uppercase;position:relative;z-index:1;}
+.page-hero-label::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.4;transform:scale(1.5);}}
+.page-hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:900;color:var(--white);letter-spacing:-1px;line-height:1.1;position:relative;z-index:1;}
+.page-hero h1 .accent{background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.page-hero p{margin-top:1.5rem;font-size:clamp(.95rem,2vw,1.1rem);color:var(--muted);max-width:540px;margin-left:auto;margin-right:auto;line-height:1.9;position:relative;z-index:1;}
+
+.section-label{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;}
+.section-title{font-size:clamp(1.8rem,4vw,3rem);font-weight:900;color:var(--white);line-height:1.2;letter-spacing:-.5px;}
+.section-sub{font-size:1rem;color:var(--muted);line-height:1.9;max-width:540px;}
+.gold-line{width:48px;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:2px;margin:1.2rem 0;}
+
+.story{padding:clamp(5rem,10vw,9rem) 6%;background:var(--surface);position:relative;overflow:hidden;}
+.story::before{content:'';position:absolute;top:-200px;right:-200px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.06),transparent 70%);pointer-events:none;}
+.story-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto;}
+.story-text .section-sub{margin-top:1.2rem;font-size:clamp(1rem,2vw,1.15rem);max-width:100%;}
+.story-image img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-lg);border:1px solid var(--border);transition:transform .4s;}
+.story-image img:hover{transform:scale(1.02);}
+
+.mission-vision{padding:clamp(5rem,10vw,9rem) 6%;background:var(--ink);}
+.mv-header{text-align:center;max-width:600px;margin:0 auto 4rem;}
+.mv-header .gold-line{margin:1rem auto;}.mv-header .section-sub{margin:1rem auto 0;}
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:900px;margin:0 auto;}
+.mv-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);padding:2.5rem 2rem;transition:all .3s;position:relative;overflow:hidden;}
+.mv-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(37,99,235,.04),transparent);opacity:0;transition:opacity .3s;}
+.mv-card:hover{border-color:rgba(37,99,235,.25);transform:translateY(-4px);}
+.mv-card:hover::before{opacity:1;}
+.mv-icon{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,rgba(37,99,235,.15),rgba(37,99,235,.05));border:1px solid rgba(37,99,235,.2);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.2rem;}
+.mv-card h3{font-size:1.3rem;font-weight:800;color:var(--white);margin-bottom:.8rem;}
+.mv-card p{font-size:.92rem;color:var(--muted);line-height:1.9;}
+
+.values{padding:clamp(5rem,10vw,9rem) 6%;background:var(--surface);text-align:center;position:relative;overflow:hidden;}
+.values::after{content:'ACCESS';position:absolute;bottom:-2rem;left:50%;transform:translateX(-50%);font-size:clamp(5rem,18vw,14rem);font-weight:900;letter-spacing:10px;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.04);pointer-events:none;white-space:nowrap;}
+.values-header{max-width:600px;margin:0 auto 4rem;position:relative;z-index:1;}
+.values-header .gold-line{margin:1rem auto;}.values-header .section-sub{margin:1rem auto 0;}
+.values-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;max-width:900px;margin:0 auto;position:relative;z-index:1;}
+.value-pill{padding:12px 26px;border-radius:50px;font-size:.95rem;font-weight:700;border:1px solid var(--border);background:var(--card);color:var(--text);transition:all .3s;cursor:default;white-space:nowrap;}
+.value-pill:hover{border-color:rgba(37,99,235,.4);color:var(--gold);background:rgba(37,99,235,.06);transform:translateY(-2px);}
+
+.stats{padding:clamp(4rem,8vw,7rem) 6%;background:var(--ink);}
+.stats-grid{display:flex;justify-content:center;gap:4rem;flex-wrap:wrap;max-width:900px;margin:0 auto;}
+.stat-item{text-align:center;}
+.stat-num{font-size:clamp(2rem,4vw,3rem);font-weight:900;background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.88rem;color:var(--muted);font-weight:600;letter-spacing:1px;}
+
+.cta{padding:clamp(5rem,10vw,8rem) 6%;background:var(--surface);text-align:center;position:relative;overflow:hidden;}
+.cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 50% at 30% 50%,rgba(37,99,235,.08),transparent 60%),radial-gradient(ellipse 50% 50% at 70% 50%,rgba(124,58,237,.06),transparent 60%);pointer-events:none;}
+.cta-inner{position:relative;z-index:1;max-width:600px;margin:0 auto;}
+.cta .section-title{margin-bottom:1rem;}
+.cta p{font-size:1rem;color:var(--muted);line-height:1.9;margin-bottom:2.5rem;}
+.cta-btn{display:inline-flex;align-items:center;gap:10px;padding:16px 40px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--white);font-family:'Cairo',sans-serif;font-size:1.05rem;font-weight:800;border-radius:50px;border:none;cursor:pointer;transition:all .3s;box-shadow:0 8px 32px rgba(37,99,235,.3);}
+.cta-btn:hover{transform:translateY(-3px);box-shadow:0 16px 48px rgba(37,99,235,.45);}
+
+footer{background:var(--surface);border-top:1px solid var(--border);padding:clamp(3rem,6vw,5rem) 6% 2.5rem;}
+.footer-top{display:flex;align-items:flex-start;justify-content:space-between;gap:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border);flex-wrap:wrap;}
+.footer-brand .logo{font-size:2rem;margin-bottom:1rem;display:block;}
+.footer-brand p{font-size:.9rem;color:var(--muted);line-height:1.8;max-width:260px;}
+.footer-contact h4{font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;}
+.footer-contact a{display:block;font-size:.95rem;color:var(--muted);margin-bottom:.7rem;transition:color .3s;}
+.footer-contact a:hover{color:var(--white);}
+.footer-social{display:flex;gap:12px;margin-top:1rem;}
+.footer-social a{width:40px;height:40px;border-radius:12px;background:var(--card);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:all .3s;margin-bottom:0;}
+.footer-social a:hover{border-color:var(--gold);transform:translateY(-2px);color:var(--gold);}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;padding-top:2rem;flex-wrap:wrap;gap:1rem;}
+.footer-copy{font-size:.82rem;color:rgba(255,255,255,.25);}
+.footer-nav{display:flex;gap:2rem;}.footer-nav a{font-size:.82rem;color:rgba(255,255,255,.3);transition:color .3s;}.footer-nav a:hover{color:var(--gold);}
+
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;z-index:1100;}
+.hamburger span{width:22px;height:2px;background:#ccc;border-radius:2px;transition:all .3s;}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.hamburger.active span:nth-child(2){opacity:0;}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+.sidebar-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1050;backdrop-filter:blur(4px);}
+.sidebar-overlay.show{display:block;}
+.sidebar{position:fixed;top:0;right:-300px;width:280px;height:100vh;background:rgba(12,12,24,0.98);border-left:1px solid rgba(255,255,255,0.08);z-index:1060;transition:right .35s ease;display:flex;flex-direction:column;padding:0;backdrop-filter:blur(30px);}
+.sidebar.open{right:0;}
+.sidebar-header{display:flex;align-items:center;gap:12px;padding:24px 20px;border-bottom:1px solid rgba(255,255,255,0.07);}
+.sidebar-header img{width:40px;height:40px;border-radius:10px;}
+.sidebar-header span{font-size:1.1rem;font-weight:900;letter-spacing:3px;background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.sidebar-links{flex:1;display:flex;flex-direction:column;padding:16px 12px;gap:4px;}
+.sidebar-links a{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;font-size:.95rem;font-weight:600;color:rgba(255,255,255,0.55);transition:all .25s;text-decoration:none;}
+.sidebar-links a:hover{background:rgba(37,99,235,0.1);color:#fff;}
+.sidebar-links a.active{color:var(--gold);background:rgba(37,99,235,0.08);}
+.sidebar-links a .s-icon{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
+.sidebar-footer{padding:16px 20px;border-top:1px solid rgba(255,255,255,0.07);}
+.sidebar-footer .side-social{display:flex;gap:10px;justify-content:center;}
+.sidebar-footer .side-social a{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;font-size:1rem;text-decoration:none;transition:all .3s;}
+.sidebar-footer .side-social a:hover{border-color:var(--gold);transform:translateY(-2px);}
+@media(max-width:900px){nav{padding:0 4%;}.menu{display:none;}.hamburger{display:flex;}.story-inner{grid-template-columns:1fr;gap:3rem;}.story-image{order:-1;}.mv-grid{grid-template-columns:1fr;gap:1.5rem;}.stats-grid{gap:2.5rem;}.footer-top{flex-direction:column;gap:2rem;}}
+@media(max-width:600px){nav{height:64px;}.page-hero{padding:110px 5% 60px;}.mv-card{padding:2rem 1.5rem;}.values-grid{gap:.7rem;}.value-pill{font-size:.85rem;padding:10px 20px;}.stats-grid{gap:2rem;}.cta{padding:4rem 5%;}.footer-nav{gap:1.2rem;}}
+</style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "من نحن | Access Digital Marketing - access-digital-marketing",
+        "description": "من نحن — Access Digital Marketing (access-digital-marketing) وكالة تسويق رقمي متخصصة في بناء الهويات الرقمية وإدارة الحملات الإعلانية وتطوير المواقع وحماية المواقع الإلكترونية",
+        "url": "https://access-4t1.pages.dev/about.html",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "ACCESS Digital Marketing",
+            "alternateName": "access-digital-marketing",
+            "url": "https://access-4t1.pages.dev/",
+            "logo": "https://access-4t1.pages.dev/images/abut-access.png",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Cairo",
+                "addressCountry": "EG"
+            },
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+20-1023067549",
+                "contactType": "customer service"
+            }
+        }
+    }
+    </script>
+</head>
+<body>
+
+<nav>
+    <span class="logo" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+    <img src="im/ico.ico" alt="icon" style="width:36px;height:36px;border-radius:8px;">
+    <span>ACCESS Digital Marketing</span>
+  </a>
+  <ul class="menu">
+    <li><a href="index.html" data-ar="الرئيسية" data-en="Home" data-fr="Accueil" data-de="Startseite" data-it="Home">الرئيسية</a></li>
+    <li><a href="about.html" data-ar="من نحن" data-en="About Us" data-fr="À propos" data-de="Über uns" data-it="Chi siamo">من نحن</a></li>
+    <li><a href="servis.html" data-ar="خدماتنا" data-en="Services" data-fr="Services" data-de="Dienstleistungen" data-it="Servizi">خدماتنا</a></li>
+    <li><a href="scanner.html" data-ar="الفحص" data-en="Scanner" data-fr="Scanner" data-de="Scanner" data-it="Scanner">الفحص</a></li>
+    <li><a href="contact.html" data-ar="تواصل" data-en="Contact" data-fr="Contact" data-de="Kontakt" data-it="Contatto">تواصل</a></li>
+  </ul>
+  <div class="lang-dropdown" id="langDropdown">
+    <button id="langBtn"><span class="lang-flag" id="langFlag">🇸🇦</span> <span id="langCode">AR</span> <span class="lang-arrow">▼</span></button>
+    <div class="lang-menu" id="langMenu">
+      <button onclick="setLang('ar')" class="active" data-lang="ar"><span class="lang-emoji">🇸🇦</span> العربية</button>
+      <button onclick="setLang('en')" data-lang="en"><span class="lang-emoji">🇺🇸</span> English</button>
+      <button onclick="setLang('fr')" data-lang="fr"><span class="lang-emoji">🇫🇷</span> Français</button>
+      <button onclick="setLang('de')" data-lang="de"><span class="lang-emoji">🇩🇪</span> Deutsch</button>
+      <button onclick="setLang('it')" data-lang="it"><span class="lang-emoji">🇮🇹</span> Italiano</button>
+    </div>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
+</nav>
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header"><img src="im/ico.ico" alt="icon"><span>ACCESS</span></div>
+  <div class="sidebar-links">
+    <a href="index.html"><span class="s-icon">🏠</span><span data-ar="الرئيسية" data-en="Home" data-fr="Accueil" data-de="Startseite" data-it="Home">الرئيسية</span></a>
+    <a href="about.html" class="active"><span class="s-icon">👤</span><span data-ar="من نحن" data-en="About Us" data-fr="À propos" data-de="Über uns" data-it="Chi siamo">من نحن</span></a>
+    <a href="servis.html"><span class="s-icon">⚙️</span><span data-ar="خدماتنا" data-en="Services" data-fr="Services" data-de="Dienstleistungen" data-it="Servizi">خدماتنا</span></a>
+    <a href="scanner.html"><span class="s-icon">🔍</span><span data-ar="فحص المواقع" data-en="Website Scanner" data-fr="Scanner Web" data-de="Website-Scanner" data-it="Scanner Web">فحص المواقع</span></a>
+    <a href="contact.html"><span class="s-icon">📞</span><span data-ar="تواصل معنا" data-en="Contact Us" data-fr="Contactez-nous" data-de="Kontakt" data-it="Contattaci">تواصل معنا</span></a>
+  </div>
+  <div class="sidebar-footer"><div class="side-social">
+    <a href="https://www.facebook.com/share/1D6gkB14aq/" target="_blank">📘</a>
+    <a href="https://wa.me/201023067549" target="_blank">💬</a>
+    <a href="https://www.instagram.com/acc_ess2026?igsh=OWM3b3U5ZnBodG81" target="_blank">📸</a>
+    <a href="https://www.youtube.com/@AccessDigitalMarketing" target="_blank">🎬</a>
+    <a href="https://www.linkedin.com/company/access-digital-marketing" target="_blank">💼</a>
+  </div></div>
+
+<div class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-label" data-ar="Access Digital Marketing" data-en="Access Digital Marketing" data-fr="Access Digital Marketing" data-de="Access Digital Marketing" data-it="Access Digital Marketing">Access Digital Marketing</div>
+  <h1 data-ar='من نحن — <span class="accent">حكايتنا</span>' data-en='About Us — <span class="accent">Our Story</span>' data-fr='À propos — <span class="accent">Notre histoire</span>' data-de='Über uns — <span class="accent">Unsere Geschichte</span>' data-it='Chi siamo — <span class="accent">La Nostra Storia</span>'>من نحن — <span class="accent">حكايتنا</span></h1>
+  <p data-ar="نبني مستقبلك الرقمي بشغف وإبداع من قلب مصر إلى العالم. تعرف على قصتنا، رؤيتنا، وقيمنا التي تجعلنا مختلفين." data-en="We build your digital future with passion and creativity from the heart of Egypt to the world. Learn our story, our vision, and the values that set us apart." data-fr="Nous construisons votre avenir digital avec passion et créativité depuis le cœur de l'Égypte jusqu'au monde." data-de="Wir bauen Ihre digitale Zukunft mit Leidenschaft und Kreativität aus dem Herzen Ägyptens in die Welt." data-it="Costruiamo il tuo futuro digitale con passione e creatività dal cuore dell'Egitto al mondo.">نبني مستقبلك الرقمي بشغف وإبداع من قلب مصر إلى العالم. تعرف على قصتنا، رؤيتنا، وقيمنا التي تجعلنا مختلفين.</p>
+</div>
+
+<section class="story">
+  <div class="story-inner">
+    <div class="story-text">
+      <span class="section-label" data-ar="قصتنا" data-en="OUR STORY" data-fr="NOTRE HISTOIRE" data-de="UNSERE GESCHICHTE" data-it="LA NOSTRA STORIA">قصتنا</span>
+      <div class="gold-line"></div>
+      <h2 class="section-title" data-ar='نحن ACCESS<br>من مصر إلى العالم' data-en='We Are ACCESS<br>From Egypt to the World' data-fr='Nous sommes ACCESS<br>D\'Égypte au monde' data-de='Wir sind ACCESS<br>Von Ägypten in die Welt' data-it='Siamo ACCESS<br>Dall\'Egitto al mondo'>نحن ACCESS<br>من مصر إلى العالم</h2>
+      <p class="section-sub" data-ar="Access Digital Marketing وكالة مصرية متخصصة في التسويق الإلكتروني، تصميم وتطوير المواقع، الهوية البصرية، الجرافيك ديزاين، حماية المواقع الإلكترونية، وإدارة الحملات الإعلانية. انطلقنا بهدف واضح — تمكين الشركات والأفراد من بناء حضور رقمي قوي يحقق النمو والانتشار في سوق تنافسي." data-en="Access Digital Marketing is an Egyptian agency specialized in digital marketing, website design & development, visual identity, graphic design, website security, and ad campaign management. We started with a clear goal — empowering businesses and individuals to build a strong digital presence that drives growth and reach in a competitive market." data-fr="Access Digital Marketing est une agence égyptienne spécialisée en marketing digital, conception et développement de sites web, identité visuelle, design graphique, sécurité web et gestion de campagnes publicitaires." data-de="Access Digital Marketing ist eine ägyptische Agentur, spezialisiert auf digitales Marketing, Webdesign und -entwicklung, visuelle Identität, Grafikdesign, Websitesicherheit und Werbekampagnen." data-it="Access Digital Marketing è un'agenzia egiziana specializzata in marketing digitale, design e sviluppo web, identità visiva, grafica, sicurezza web e gestione delle campagne pubblicitarie.">Access Digital Marketing وكالة مصرية متخصصة في التسويق الإلكتروني، تصميم وتطوير المواقع، الهوية البصرية، الجرافيك ديزاين، حماية المواقع الإلكترونية، وإدارة الحملات الإعلانية. انطلقنا بهدف واضح — تمكين الشركات والأفراد من بناء حضور رقمي قوي يحقق النمو والانتشار في سوق تنافسي.</p>
+      <p class="section-sub" style="margin-top:1rem;" data-ar="نؤمن بأن وراء كل علامة تجارية قصة تستحق أن تُروى بأفضل صورة. لهذا نمزج بين الإبداع والاستراتيجية والتحليل لنقدم حلولاً رقمية تصنع الفرق الحقيقي." data-en="We believe that behind every brand is a story worth telling in the best light. That's why we blend creativity, strategy, and analytics to deliver digital solutions that make a real difference." data-fr="Nous croyons que derrière chaque marque se cache une histoire qui mérite d'être racontée. C'est pourquoi nous mélangeons créativité, stratégie et analytique." data-de="Wir glauben, dass hinter jeder Marke eine Geschichte steckt, die erzählt werden sollte. Deshalb verbinden wir Kreativität, Strategie und Analyse." data-it="Crediamo che dietro ogni marchio ci sia una storia che merita di essere raccontata. Per questo uniamo creatività, strategia e analisi.">نؤمن بأن وراء كل علامة تجارية قصة تستحق أن تُروى بأفضل صورة. لهذا نمزج بين الإبداع والاستراتيجية والتحليل لنقدم حلولاً رقمية تصنع الفرق الحقيقي.</p>
+    </div>
+    <div class="story-image">
+      <img src="im/abut-access.png" alt="Access Digital Marketing - access-digital-marketing">
+    </div>
+  </div>
+</section>
+
+<section class="mission-vision">
+  <div class="mv-header">
+    <span class="section-label" data-ar="رسالتنا ورؤيتنا" data-en="MISSION & VISION" data-fr="MISSION & VISION" data-de="MISSION & VISION" data-it="MISSIONE & VISIONE">رسالتنا ورؤيتنا</span>
+    <div class="gold-line"></div>
+    <h2 class="section-title" data-ar='ما نؤمن به<br>وما نسعى إليه' data-en='What We Believe<br>And What We Strive For' data-fr='Ce en quoi nous croyons<br>et ce que nous visons' data-de='Was wir glauben<br>und wonach wir streben' data-it='In cosa crediamo<br>e cosa cerchiamo'>ما نؤمن به<br>وما نسعى إليه</h2>
+    <p class="section-sub" data-ar="كل خطوة نخطوها مدفوعة برسالة واضحة ورؤية تطمح للأفضل دائماً." data-en="Every step we take is driven by a clear mission and a vision that always aims higher." data-fr="Chaque pas que nous faisons est guidé par une mission claire et une vision qui vise toujours plus haut." data-de="Jeder Schritt, den wir tun, wird von einer klaren Mission und einer Vision angetrieben, die immer höher zielt." data-it="Ogni passo che facciamo è guidato da una missione chiara e una visione che punta sempre più in alto.">كل خطوة نخطوها مدفوعة برسالة واضحة ورؤية تطمح للأفضل دائماً.</p>
+  </div>
+  <div class="mv-grid">
+    <div class="mv-card">
+      <div class="mv-icon">✦</div>
+      <h3 data-ar="رسالتنا" data-en="Our Mission" data-fr="Notre Mission" data-de="Unsere Mission" data-it="La Nostra Missione">رسالتنا</h3>
+      <p data-ar="نسعى إلى تمكين الشركات والعلامات التجارية من الوصول إلى عملائها من خلال التسويق الإلكتروني، وتصميم المواقع، والجرافيك ديزاين، والحملات الإعلانية الإبداعية، وحماية المواقع الإلكترونية، لنحقق لهم نمواً مستداماً وانتشاراً واسعاً في سوق تنافسي." data-en="We aim to empower businesses and brands to reach their clients through digital marketing, website design, graphic design, creative ad campaigns, and website security, achieving sustainable growth and wide reach in a competitive market." data-fr="Nous visons à permettre aux entreprises d'atteindre leurs clients grâce au marketing digital, au design web, au design graphique, aux campagnes créatives et à la sécurité web." data-de="Wir möchten Unternehmen befähigen, ihre Kunden durch digitales Marketing, Webdesign, Grafikdesign, kreative Kampagnen und Websitesicherheit zu erreichen." data-it="Miriamo a abilitare le aziende a raggiungere i propri clienti attraverso il marketing digitale, il design web, la grafica, le campagne creative e la sicurezza web.">نسعى إلى تمكين الشركات والعلامات التجارية من الوصول إلى عملائها من خلال التسويق الإلكتروني، وتصميم المواقع، والجرافيك ديزاين، والحملات الإعلانية الإبداعية، وحماية المواقع الإلكترونية، لنحقق لهم نمواً مستداماً وانتشاراً واسعاً في سوق تنافسي.</p>
+    </div>
+    <div class="mv-card">
+      <div class="mv-icon">🎯</div>
+      <h3 data-ar="رؤيتنا" data-en="Our Vision" data-fr="Notre Vision" data-de="Unsere Vision" data-it="La Nostra Visione">رؤيتنا</h3>
+      <p data-ar="نكون الشريك الرقمي الأكثر ثقة للشركات ورواد الأعمال في مصر والعالم العربي، وأن نقدم حلولاً إبداعية في التسويق الإلكتروني وتصميم المواقع والجرافيك ديزاين وحماية المواقع تساهم في بناء علامات تجارية ناجحة ومستدامة." data-en="To be the most trusted digital partner for businesses and entrepreneurs in Egypt and the Arab world, providing creative solutions in digital marketing, web design, graphic design, and website security that contribute to building successful and sustainable brands." data-fr="Être le partenaire digital le plus fiable pour les entreprises et entrepreneurs en Égypte et dans le monde arabe." data-de="Der vertrauenswürdigste digitale Partner für Unternehmen und Unternehmer in Ägypten und der arabischen Welt sein." data-it="Essere il partner digitale più affidabile per aziende e imprenditori in Egitto e nel mondo arabo.">نكون الشريك الرقمي الأكثر ثقة للشركات ورواد الأعمال في مصر والعالم العربي، وأن نقدم حلولاً إبداعية في التسويق الإلكتروني وتصميم المواقع والجرافيك ديزاين وحماية المواقع تساهم في بناء علامات تجارية ناجحة ومستدامة.</p>
+    </div>
+  </div>
+</section>
+
+<section class="values">
+  <div class="values-header">
+    <span class="section-label" data-ar="قيمنا" data-en="OUR VALUES" data-fr="NOS VALEURS" data-de="UNSERE WERTE" data-it="I NOSTRI VALORI">قيمنا</span>
+    <div class="gold-line"></div>
+    <h2 class="section-title" data-ar='ما يجعلنا<br><span style="background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">نختلف</span>' data-en='What Makes Us<br><span style="background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Different</span>' data-fr='Ce qui nous<br><span style="background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">différencie</span>' data-de='Was uns<br><span style="background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">unterscheidet</span>' data-it='Ciò che ci<br><span style="background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">distingue</span>'>ما يجعلنا<br><span style="background:linear-gradient(135deg,#2563eb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">نختلف</span></h2>
+    <p class="section-sub" data-ar="القيم الأساسية التي توجه كل مشروع وكل قرار نتخذه." data-en="The core values that guide every project and every decision we make." data-fr="Les valeurs fondamentales qui guident chaque projet et chaque décision." data-de="Die Kernwerte, die jedes Projekt und jede Entscheidung leiten." data-it="I valori fondamentali che guidano ogni progetto e ogni decisione.">القيم الأساسية التي توجه كل مشروع وكل قرار نتخذه.</p>
+  </div>
+  <div class="values-grid">
+    <div class="value-pill" data-ar="الإبداع" data-en="Creativity" data-fr="Créativité" data-de="Kreativität" data-it="Creatività">الإبداع</div>
+    <div class="value-pill" data-ar="التميّز" data-en="Excellence" data-fr="Excellence" data-de="Exzellenz" data-it="Eccellenza">التميّز</div>
+    <div class="value-pill" data-ar="المسؤولية" data-en="Responsibility" data-fr="Responsabilité" data-de="Verantwortung" data-it="Responsabilità">المسؤولية</div>
+    <div class="value-pill" data-ar="الابتكار" data-en="Innovation" data-fr="Innovation" data-de="Innovation" data-it="Innovazione">الابتكار</div>
+    <div class="value-pill" data-ar="الالتزام" data-en="Commitment" data-fr="Engagement" data-de="Engagement" data-it="Impegno">الالتزام</div>
+    <div class="value-pill" data-ar="التطوير المستمر" data-en="Continuous Growth" data-fr="Croissance continue" data-de="Kontinuierliches Wachstum" data-it="Crescita continua">التطوير المستمر</div>
+    <div class="value-pill" data-ar="الشغف" data-en="Passion" data-fr="Passion" data-de="Leidenschaft" data-it="Passione">الشغف</div>
+    <div class="value-pill" data-ar="التعاون" data-en="Collaboration" data-fr="Collaboration" data-de="Zusammenarbeit" data-it="Collaborazione">التعاون</div>
+    <div class="value-pill" data-ar="رضا العميل" data-en="Client Satisfaction" data-fr="Satisfaction client" data-de="Kundenzufriedenheit" data-it="Soddisfazione clienti">رضا العميل</div>
+    <div class="value-pill" data-ar="المصداقية" data-en="Integrity" data-fr="Intégrité" data-de="Integrität" data-it="Integrità">المصداقية</div>
+    <div class="value-pill" data-ar="الشفافية" data-en="Transparency" data-fr="Transparence" data-de="Transparenz" data-it="Trasparenza">الشفافية</div>
+    <div class="value-pill" data-ar="الإتقان" data-en="Mastery" data-fr="Maîtrise" data-de="Meisterschaft" data-it="Maestria">الإتقان</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stats-grid">
+    <div class="stat-item"><div class="stat-num">+150</div><div class="stat-label" data-ar="عميل راضٍ" data-en="Happy Clients" data-fr="Clients satisfaits" data-de="Zufriedene Kunden" data-it="Clienti soddisfatti">عميل راضٍ</div></div>
+    <div class="stat-item"><div class="stat-num">+300</div><div class="stat-label" data-ar="مشروع منجز" data-en="Projects Done" data-fr="Projets réalisés" data-de="Projekte abgeschlossen" data-it="Progetti completati">مشروع منجز</div></div>
+    <div class="stat-item"><div class="stat-num">5+</div><div class="stat-label" data-ar="سنوات خبرة" data-en="Years Experience" data-fr="Années d'expérience" data-de="Jahre Erfahrung" data-it="Anni di esperienza">سنوات خبرة</div></div>
+    <div class="stat-item"><div class="stat-num">98%</div><div class="stat-label" data-ar="نسبة رضا العملاء" data-en="Client Satisfaction" data-fr="Satisfaction client" data-de="Kundenzufriedenheit" data-it="Soddisfazione clienti">نسبة رضا العملاء</div></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-inner">
+    <span class="section-label" data-ar="هل أنت مستعد؟" data-en="READY?" data-fr="PRÊT ?" data-de="BEREIT?" data-it="PRONTO?">هل أنت مستعد؟</span>
+    <div class="gold-line" style="margin:1rem auto;"></div>
+    <h2 class="section-title" data-ar='لنبني معاً<br>مستقبلك الرقمي' data-en="Let's Build Your<br>Digital Future Together" data-fr='Construisons ensemble<br>votre avenir digital' data-de='Lassen Sie uns gemeinsam<br>Ihre digitale Zukunft bauen' data-it='Costruiamo insieme<br>il tuo futuro digitale'>لنبني معاً<br>مستقبلك الرقمي</h2>
+    <p data-ar="تواصل معنا اليوم واحصل على استشارة مجانية لتحليل احتياجاتك الرقمية ووضع خطة تسويقية مخصصة لنشاطك التجاري." data-en="Contact us today and get a free consultation to analyze your digital needs and create a tailored marketing plan for your business." data-fr="Contactez-nous aujourd'hui et obtenez une consultation gratuite pour analyser vos besoins digitaux." data-de="Kontaktieren Sie uns heute für eine kostenlose Beratung zur Analyse Ihrer digitalen Bedürfnisse." data-it="Contattaci oggi per una consulenza gratuita per analizzare le tue esigenze digitali.">تواصل معنا اليوم واحصل على استشارة مجانية لتحليل احتياجاتك الرقمية ووضع خطة تسويقية مخصصة لنشاطك التجاري.</p>
+    <a href="https://wa.me/201023067549" class="cta-btn" data-ar="احجز استشارتك المجانية ←" data-en="Book Your Free Consultation →" data-fr="Réservez votre consultation gratuite →" data-de="Kostenlose Beratung buchen →" data-it="Prenota la tua consulenza gratuita →">احجز استشارتك المجانية ←</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo">ACCESS</span>
+      <p data-ar="Access Digital Marketing — نبني مستقبلك الرقمي خطوة بخطوة من مصر إلى العالم." data-en="Access Digital Marketing — Building your digital future step by step, from Egypt to the world." data-fr="Access Digital Marketing — Construire votre avenir digital pas à pas." data-de="Access Digital Marketing — Ihre digitale Zukunft Schritt für Schritt aufbauen." data-it="Access Digital Marketing — Costruire il tuo futuro digitale passo dopo passo.">Access Digital Marketing — نبني مستقبلك الرقمي خطوة بخطوة من مصر إلى العالم.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/1D6gkB14aq/" target="_blank" title="Facebook">📘</a>
+        <a href="https://wa.me/201023067549" target="_blank" title="WhatsApp">💬</a>
+        <a href="https://www.instagram.com/acc_ess2026?igsh=OWM3b3U5ZnBodG81" target="_blank" title="Instagram">📸</a>
+        <a href="https://www.youtube.com/@AccessDigitalMarketing" target="_blank" title="YouTube">🎬</a>
+        <a href="https://www.linkedin.com/company/access-digital-marketing" target="_blank" title="LinkedIn">💼</a>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <h4 data-ar="تواصل معنا" data-en="GET IN TOUCH" data-fr="CONTACT" data-de="KONTAKT" data-it="CONTATTO">تواصل معنا</h4>
+      <a href="tel:01023067549">📞 01023067549</a>
+      <a href="https://access-4t1.pages.dev" target="_blank">🌐 access-4t1.pages.dev</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Access Digital Marketing (access-digital-marketing) — <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved" data-fr="Tous droits réservés" data-de="Alle Rechte vorbehalten" data-it="Tutti i diritti riservati">جميع الحقوق محفوظة</span></span>
+    <nav class="footer-nav">
+      <a href="index.html" data-ar="الرئيسية" data-en="Home" data-fr="Accueil" data-de="Startseite" data-it="Home">الرئيسية</a>
+      <a href="about.html" data-ar="من نحن" data-en="About" data-fr="À propos" data-de="Über uns" data-it="Chi siamo">من نحن</a>
+      <a href="servis.html" data-ar="خدماتنا" data-en="Services" data-fr="Services" data-de="Leistungen" data-it="Servizi">خدماتنا</a>
+      <a href="contact.html" data-ar="تواصل" data-en="Contact" data-fr="Contact" data-de="Kontakt" data-it="Contatto">تواصل</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- SEO: access-digital-marketing | ACCESS Digital Marketing | من نحن | about us | وكالة التسويق الرقمي | digital marketing agency egypt -->
+<script>
+function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open');document.getElementById('sidebarOverlay').classList.toggle('show');document.getElementById('hamburger').classList.toggle('active');}
+let currentLang='ar';
+const langFlags={ar:'🇸🇦',en:'🇺🇸',fr:'🇫🇷',de:'🇩🇪',it:'🇮🇹'};
+const langCodes={ar:'AR',en:'EN',fr:'FR',de:'DE',it:'IT'};
+function setLang(lang){currentLang=lang;const html=document.documentElement;html.lang=lang;html.dir=(lang==='ar')?'rtl':'ltr';document.getElementById('langFlag').textContent=langFlags[lang];document.getElementById('langCode').textContent=langCodes[lang];document.querySelectorAll('[data-'+lang+']').forEach(el=>{const val=el.getAttribute('data-'+lang);if(val){if(val.includes('<')&&val.includes('>')){el.innerHTML=val;}else{el.textContent=val;}}});document.querySelectorAll('.lang-menu button').forEach(btn=>{btn.classList.toggle('active',btn.getAttribute('data-lang')===lang);});document.getElementById('langMenu').classList.remove('show');document.getElementById('langDropdown').classList.remove('open');localStorage.setItem('access-lang',lang);}
+document.getElementById('langBtn').addEventListener('click',(e)=>{e.stopPropagation();document.getElementById('langMenu').classList.toggle('show');document.getElementById('langDropdown').classList.toggle('open');});
+document.addEventListener('click',()=>{document.getElementById('langMenu').classList.remove('show');document.getElementById('langDropdown').classList.remove('open');});
+const savedLang=localStorage.getItem('access-lang');if(savedLang&&langFlags[savedLang]){setLang(savedLang);}
+window.addEventListener('scroll',()=>{const nav=document.querySelector('nav');nav.style.background=window.scrollY>50?'rgba(8,8,15,0.98)':'rgba(8,8,15,0.85)';});
+const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)';}});},{threshold:0.1});
+document.querySelectorAll('.mv-card,.value-pill,.stat-item').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(24px)';el.style.transition='opacity .6s ease, transform .6s ease';observer.observe(el);});
+</script>
+</body>
+</html>
+

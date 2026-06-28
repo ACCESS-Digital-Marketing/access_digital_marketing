@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e53935"/>
+      <stop offset="100%" style="stop-color:#ff8a65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" rx="20"/>
+  <g transform="translate(400,210)" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="-40,-50 -40,50 60,0" fill="white" opacity="0.15"/>
+    <polygon points="-40,-50 -40,50 60,0"/>
+    <rect x="-55" y="-55" width="120" height="110" rx="8" stroke-dasharray="10,8"/>
+  </g>
+  <text x="400" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="white">مونتاج الفيديوهات</text>
+</svg>

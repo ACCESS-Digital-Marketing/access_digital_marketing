@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed"/>
+      <stop offset="100%" style="stop-color:#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" rx="20"/>
+  <g transform="translate(400,200)" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="-20" r="55"/>
+    <path d="M0,-75 L0,-20"/>
+    <path d="M-48,-47 L-15,-33"/>
+    <path d="M48,-47 L15,-33"/>
+    <path d="M-48,7 L-15,-7"/>
+    <path d="M48,7 L15,-7"/>
+    <circle cx="0" cy="-20" r="12" fill="white" stroke="none"/>
+    <circle cx="-30" cy="-50" r="8" fill="white" stroke="none" opacity="0.6"/>
+    <circle cx="30" cy="-50" r="8" fill="white" stroke="none" opacity="0.6"/>
+    <circle cx="-35" cy="5" r="8" fill="white" stroke="none" opacity="0.6"/>
+    <circle cx="35" cy="5" r="8" fill="white" stroke="none" opacity="0.6"/>
+  </g>
+  <text x="400" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="white">التصميم الجرافيك</text>
+</svg>
